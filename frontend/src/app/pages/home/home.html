@@ -1,0 +1,487 @@
+<div class="page">
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <h1 class="brand">
+        <i class="fas fa-shield-alt brand-icon"></i>
+        SecureGuard Insurance
+      </h1>
+      <div class="nav-actions">
+          <ng-container *ngIf="currentUser$ | async as user; else notLoggedIn">
+          <span class="welcome">
+            <i class="fas fa-user-circle"></i>
+            Welcome, {{ user.name }}
+          </span>
+          <a routerLink="/dashboard" class="btn btn-primary">
+            <i class="fas fa-tachometer-alt"></i>
+              Dashboard
+            </a>
+          </ng-container>
+          <ng-template #notLoggedIn>
+          <a routerLink="/login" class="btn btn-outline">
+            <i class="fas fa-sign-in-alt"></i>
+              Sign In
+            </a>
+          <a routerLink="/register" class="btn btn-primary">
+            <i class="fas fa-user-plus"></i>
+              Get Started
+            </a>
+          </ng-template>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container">
+  <!-- Hero Section -->
+    <header class="section-header">
+      <h2>
+            <i class="fas fa-shield-alt"></i>
+            Your Trusted Insurance Partner
+      </h2>
+          <p>Join over <strong>50,000+ satisfied customers</strong> who trust SecureGuard Insurance for comprehensive coverage, fast claims processing, and exceptional customer service. Experience the future of insurance management.</p>
+    </header>
+
+    <!-- Hero Stats -->
+    <div class="stats-grid">
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper customers">
+            <i class="fas fa-users stat-icon"></i>
+          </div>
+          <div class="stat-label">Happy Customers</div>
+          <div class="stat-value">50,000+</div>
+          <p class="stat-desc">Trusted by customers worldwide</p>
+        </div>
+              </div>
+        
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper approval">
+            <i class="fas fa-check-circle stat-icon"></i>
+              </div>
+            <div class="stat-label">Claims Approval</div>
+          <div class="stat-value">99.8%</div>
+          <p class="stat-desc">Industry-leading approval rate</p>
+        </div>
+      </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper support">
+            <i class="fas fa-headset stat-icon"></i>
+          </div>
+            <div class="stat-label">Customer Support</div>
+          <div class="stat-value">24/7</div>
+          <p class="stat-desc">Always here when you need us</p>
+        </div>
+      </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper experience">
+            <i class="fas fa-award stat-icon"></i>
+          </div>
+          <div class="stat-label">Years of Excellence</div>
+          <div class="stat-value">25+</div>
+          <p class="stat-desc">Industry-leading insurance solutions</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="card quick-actions">
+      <div class="qa-inner">
+        <h3>
+          <i class="fas fa-bolt"></i>
+          Get Started Today
+        </h3>
+        <p>Choose your path and experience the future of insurance management with our comprehensive platform.</p>
+        <div class="qa-grid">
+          <a routerLink="/register" class="action-card">
+            <div class="action-icon-wrapper register">
+              <i class="fas fa-user-plus action-icon"></i>
+            </div>
+            <h4>Get Your Quote</h4>
+            <p>Get a personalized insurance quote in minutes and start protecting what matters most.</p>
+          </a>
+
+          <a routerLink="/policies" class="action-card">
+            <div class="action-icon-wrapper browse">
+              <i class="fas fa-search action-icon"></i>
+            </div>
+            <h4>Browse Policies</h4>
+            <p>Explore our comprehensive range of insurance policies tailored to your needs.</p>
+          </a>
+
+          <a routerLink="/login" class="action-card">
+            <div class="action-icon-wrapper login">
+              <i class="fas fa-sign-in-alt action-icon"></i>
+            </div>
+            <h4>Sign In</h4>
+            <p>Access your dashboard and manage your policies, claims, and payments seamlessly.</p>
+          </a>
+
+          <a routerLink="/claims" class="action-card">
+            <div class="action-icon-wrapper claims">
+              <i class="fas fa-clipboard-check action-icon"></i>
+            </div>
+            <h4>Submit Claim</h4>
+            <p>File a new claim quickly and track its progress with our advanced claim management system.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why Choose Us Section -->
+    <header class="section-header">
+        <h2>
+          <i class="fas fa-award"></i>
+          Why Choose SecureGuard Insurance?
+        </h2>
+        <p>With over 25 years of experience and industry-leading expertise, we provide unmatched insurance solutions.</p>
+    </header>
+
+    <div class="stats-grid">
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper leader">
+            <i class="fas fa-medal stat-icon"></i>
+          </div>
+          <div class="stat-label">Industry Leader</div>
+          <div class="stat-value">25+ Years</div>
+          <p class="stat-desc">Proven excellence with A+ rating from major credit agencies</p>
+        </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper customers">
+            <i class="fas fa-users stat-icon"></i>
+          </div>
+          <div class="stat-label">Satisfied Customers</div>
+          <div class="stat-value">50,000+</div>
+          <p class="stat-desc">Join thousands who trust us with their insurance needs</p>
+        </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper support">
+            <i class="fas fa-headset stat-icon"></i>
+          </div>
+          <div class="stat-label">Customer Support</div>
+          <div class="stat-value">24/7</div>
+          <p class="stat-desc">Round-the-clock support with dedicated agents</p>
+        </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper approval">
+            <i class="fas fa-check-circle stat-icon"></i>
+          </div>
+          <div class="stat-label">Claims Approval</div>
+          <div class="stat-value">99.8%</div>
+          <p class="stat-desc">Industry-leading approval rate with fast processing</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Policies Section -->
+    <header class="section-header">
+        <h2>
+          <i class="fas fa-star"></i>
+          Featured Insurance Policies
+        </h2>
+        <p>Discover our most popular insurance products designed to protect what matters most to you.</p>
+    </header>
+
+    <div class="stats-grid">
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper auto">
+            <i class="fas fa-car stat-icon"></i>
+          </div>
+          <div class="stat-label">Auto Insurance</div>
+          <div class="stat-value">$89/mo</div>
+          <p class="stat-desc">Comprehensive coverage with collision, liability, and roadside assistance</p>
+          <a routerLink="/policies" class="btn btn-primary" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">
+              <i class="fas fa-arrow-right"></i>
+              Get Quote
+            </a>
+          </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper home">
+            <i class="fas fa-home stat-icon"></i>
+          </div>
+          <div class="stat-label">Home Insurance</div>
+          <div class="stat-value">$45/mo</div>
+          <p class="stat-desc">Protect your home with property protection and personal liability coverage</p>
+          <a routerLink="/policies" class="btn btn-outline" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">
+            <i class="fas fa-arrow-right"></i>
+            Learn More
+          </a>
+              </div>
+            </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper health">
+            <i class="fas fa-heartbeat stat-icon"></i>
+            </div>
+          <div class="stat-label">Health Insurance</div>
+          <div class="stat-value">$120/mo</div>
+          <p class="stat-desc">Comprehensive health coverage with access to top healthcare providers</p>
+          <a routerLink="/policies" class="btn btn-outline" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">
+              <i class="fas fa-arrow-right"></i>
+              Learn More
+            </a>
+          </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper life">
+            <i class="fas fa-shield-alt stat-icon"></i>
+          </div>
+          <div class="stat-label">Life Insurance</div>
+          <div class="stat-value">$25/mo</div>
+          <p class="stat-desc">Secure your family's future with comprehensive life insurance coverage</p>
+          <a routerLink="/policies" class="btn btn-outline" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">
+              <i class="fas fa-arrow-right"></i>
+              Learn More
+            </a>
+          </div>
+        </div>
+      </div>
+
+    <!-- Additional Coverage Options -->
+    <header class="section-header">
+        <h2>
+          <i class="fas fa-shield-virus"></i>
+        Additional Coverage Options
+        </h2>
+        <p>Explore our full range of insurance products designed to protect every aspect of your life and business.</p>
+    </header>
+
+    <div class="stats-grid">
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper business">
+            <i class="fas fa-briefcase stat-icon"></i>
+          </div>
+          <div class="stat-label">Business Insurance</div>
+          <div class="stat-value">$75/mo</div>
+          <p class="stat-desc">Protect your business with general liability, property coverage, and professional liability</p>
+          <a routerLink="/policies" class="btn btn-outline" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">
+            <i class="fas fa-arrow-right"></i>
+            Explore Coverage
+          </a>
+        </div>
+      </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper travel">
+            <i class="fas fa-plane stat-icon"></i>
+          </div>
+          <div class="stat-label">Travel Insurance</div>
+          <div class="stat-value">$25/trip</div>
+          <p class="stat-desc">Protect your trips with medical emergency, trip cancellation, and baggage protection</p>
+          <a routerLink="/policies" class="btn btn-outline" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">
+              <i class="fas fa-arrow-right"></i>
+              Explore Coverage
+            </a>
+          </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper pet">
+            <i class="fas fa-paw stat-icon"></i>
+          </div>
+          <div class="stat-label">Pet Insurance</div>
+          <div class="stat-value">$35/mo</div>
+          <p class="stat-desc">Keep your furry friends healthy with comprehensive pet insurance coverage</p>
+          <a routerLink="/policies" class="btn btn-outline" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">
+              <i class="fas fa-arrow-right"></i>
+              Explore Coverage
+            </a>
+          </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper disability">
+            <i class="fas fa-wheelchair stat-icon"></i>
+          </div>
+          <div class="stat-label">Disability Insurance</div>
+          <div class="stat-value">$55/mo</div>
+          <p class="stat-desc">Protect your income with comprehensive disability insurance coverage</p>
+          <a routerLink="/policies" class="btn btn-outline" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">
+              <i class="fas fa-arrow-right"></i>
+              Explore Coverage
+            </a>
+          </div>
+        </div>
+      </div>
+
+    <!-- How It Works Section -->
+    <header class="section-header">
+        <h2>
+          <i class="fas fa-play-circle"></i>
+          How It Works
+        </h2>
+        <p>Getting the right insurance coverage is simple with our streamlined process.</p>
+    </header>
+
+    <div class="stats-grid">
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper step1">
+            <i class="fas fa-search stat-icon"></i>
+          </div>
+          <div class="stat-label">Step 1</div>
+          <div class="stat-value">Compare & Choose</div>
+          <p class="stat-desc">Browse our comprehensive range of insurance policies and compare coverage options</p>
+        </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper step2">
+            <i class="fas fa-calculator stat-icon"></i>
+          </div>
+          <div class="stat-label">Step 2</div>
+          <div class="stat-value">Get Your Quote</div>
+          <p class="stat-desc">Get an instant, personalized quote in minutes with our advanced algorithms</p>
+        </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper step3">
+            <i class="fas fa-file-signature stat-icon"></i>
+            </div>
+          <div class="stat-label">Step 3</div>
+          <div class="stat-value">Sign Up & Pay</div>
+          <p class="stat-desc">Complete your application online and make your first payment securely</p>
+        </div>
+            </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper step4">
+            <i class="fas fa-shield-check stat-icon"></i>
+          </div>
+          <div class="stat-label">Step 4</div>
+          <div class="stat-value">Stay Protected</div>
+          <p class="stat-desc">Manage your policies, submit claims, and track payments from your dashboard</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Platform Features -->
+    <header class="section-header">
+        <h2>
+          <i class="fas fa-cogs"></i>
+          Advanced Insurance Management Platform
+        </h2>
+        <p>Our cutting-edge platform provides everything you need for seamless insurance management.</p>
+    </header>
+
+    <div class="stats-grid">
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper mobile">
+            <i class="fas fa-mobile-alt stat-icon"></i>
+          </div>
+          <div class="stat-label">Mobile-First Design</div>
+          <div class="stat-value">Anywhere Access</div>
+          <p class="stat-desc">Access your insurance information anywhere, anytime with our responsive mobile platform</p>
+        </div>
+        </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper instant">
+            <i class="fas fa-bolt stat-icon"></i>
+          </div>
+          <div class="stat-label">Instant Claims Processing</div>
+          <div class="stat-value">AI-Powered</div>
+          <p class="stat-desc">Submit claims in minutes and get real-time updates with our AI-powered system</p>
+        </div>
+      </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper security">
+            <i class="fas fa-lock stat-icon"></i>
+          </div>
+          <div class="stat-label">Bank-Level Security</div>
+          <div class="stat-value">Enterprise Grade</div>
+          <p class="stat-desc">Your data is protected with enterprise-grade encryption and security protocols</p>
+        </div>
+      </div>
+
+      <div class="card stat card-glow">
+        <div class="stat-content">
+          <div class="stat-icon-wrapper analytics">
+            <i class="fas fa-chart-line stat-icon"></i>
+          </div>
+          <div class="stat-label">Smart Analytics</div>
+          <div class="stat-value">Insights & Reports</div>
+          <p class="stat-desc">Get insights into your coverage with detailed analytics and personalized recommendations</p>
+        </div>
+      </div>
+        </div>
+        
+    <!-- Final CTA Section -->
+    <div class="card quick-actions">
+      <div class="qa-inner">
+        <h3>
+          <i class="fas fa-rocket"></i>
+          Ready to Get Started?
+        </h3>
+        <p>Join thousands of satisfied customers and experience the future of insurance management. Get your personalized quote today!</p>
+        <div class="qa-grid">
+          <a routerLink="/register" class="action-card">
+            <div class="action-icon-wrapper register">
+              <i class="fas fa-user-plus action-icon"></i>
+          </div>
+            <h4>Get Your Free Quote</h4>
+            <p>Get a personalized insurance quote in minutes and start protecting what matters most.</p>
+          </a>
+
+          <a routerLink="/login" class="action-card">
+            <div class="action-icon-wrapper login">
+              <i class="fas fa-sign-in-alt action-icon"></i>
+            </div>
+            <h4>Sign In to Dashboard</h4>
+            <p>Access your dashboard and manage your policies, claims, and payments seamlessly.</p>
+          </a>
+
+          <a routerLink="/policies" class="action-card">
+            <div class="action-icon-wrapper browse">
+              <i class="fas fa-search action-icon"></i>
+            </div>
+            <h4>Browse All Policies</h4>
+            <p>Explore our comprehensive range of insurance policies tailored to your needs.</p>
+          </a>
+
+          <a routerLink="/claims" class="action-card">
+            <div class="action-icon-wrapper claims">
+              <i class="fas fa-clipboard-check action-icon"></i>
+            </div>
+            <h4>Submit a Claim</h4>
+            <p>File a new claim quickly and track its progress with our advanced claim management system.</p>
+          </a>
+            </div>
+          </div>
+        </div>
+  </main>
+</div>
