@@ -1,0 +1,28 @@
+<div class="widget policy-summary-widget">
+  <header class="widget-header">
+    <h3>Policy Summary</h3>
+    <span class="widget-id">insurance.policy-summary</span>
+  </header>
+
+  <div *ngIf="loading" class="loading"><div class="spinner"></div></div>
+
+  <div *ngIf="!loading && !policy" class="empty">
+    Select a policy from the list to view details.
+  </div>
+
+  <div *ngIf="!loading && policy" class="summary-body">
+    <div class="head">
+      <div class="title">{{ policy.title }}</div>
+      <div class="code">Code: {{ policy.code }}</div>
+    </div>
+    <p class="desc">{{ policy.description }}</p>
+    <div class="meta-grid">
+      <div><span class="lbl">Premium</span><strong>${{ policy.premium }}</strong></div>
+      <div><span class="lbl">Term</span><strong>{{ policy.termMonths }} months</strong></div>
+      <div><span class="lbl">Min. Coverage</span><strong>${{ policy.minSumInsured }}</strong></div>
+    </div>
+    <div class="ctx-trail">
+      received: <span class="key">selectedPolicyId</span> = <span class="val">"{{ policy._id }}"</span>
+    </div>
+  </div>
+</div>

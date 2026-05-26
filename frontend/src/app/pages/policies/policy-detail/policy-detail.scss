@@ -14,10 +14,10 @@
 
 .policy-info {
   padding: 2rem;
-  background: #3B59B6;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: var(--color-primary-500);
+  border: 1px solid var(--color-white-alpha-20);
   border-radius: 24px;
-  color: #fff;
+  color: var(--color-white);
 
   .policy-header {
     display: flex;
@@ -28,7 +28,7 @@
     .policy-icon {
       width: 60px;
       height: 60px;
-      background: linear-gradient(135deg, #3B59B6, #2d4a9a);
+      background: linear-gradient(135deg, var(--color-primary-500), var(--color-primary-500));
       border-radius: 16px;
       display: flex;
       align-items: center;
@@ -38,8 +38,8 @@
 
       i {
         font-size: 1.5rem;
-        color: #fff;
-        font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+        color: var(--color-white);
+        font-family: var(--font-family-icon);
         font-weight: 900;
       }
     }
@@ -48,14 +48,14 @@
       flex: 1;
 
       h2 {
-        color: #fff;
+        color: var(--color-white);
         font-size: 1.8rem;
         font-weight: 700;
         margin: 0 0 0.5rem 0;
       }
 
       .policy-code {
-        color: rgba(255, 255, 255, 0.7);
+        color: var(--color-white-alpha-70);
         font-size: 0.9rem;
         margin: 0;
       }
@@ -63,7 +63,7 @@
   }
 
   .policy-description {
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--color-white-alpha-80);
     font-size: 1rem;
     line-height: 1.6;
     margin-bottom: 2rem;
@@ -79,12 +79,12 @@
       flex-direction: column;
       gap: 0.25rem;
       padding: 1rem;
-      background: rgba(255, 255, 255, 0.1);
+      background: var(--color-white-alpha-10);
       border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid var(--color-white-alpha-10);
 
       .info-label {
-        color: rgba(255, 255, 255, 0.7);
+        color: var(--color-white-alpha-70);
         font-size: 0.8rem;
         font-weight: 500;
         text-transform: uppercase;
@@ -92,7 +92,7 @@
       }
 
       .info-value {
-        color: #fff;
+        color: var(--color-white);
         font-size: 1.1rem;
         font-weight: 700;
       }
@@ -102,13 +102,13 @@
 
 .purchase-form {
   padding: 2rem;
-  background: #3B59B6;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: var(--color-primary-500);
+  border: 1px solid var(--color-white-alpha-20);
   border-radius: 24px;
-  color: #fff;
+  color: var(--color-white);
 
   h3 {
-    color: #fff;
+    color: var(--color-white);
     font-size: 1.5rem;
     font-weight: 700;
     margin-bottom: 1.5rem;
@@ -117,8 +117,8 @@
     gap: 0.5rem;
 
     i {
-      color: rgba(255, 255, 255, 0.8);
-      font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+      color: var(--color-white-alpha-80);
+      font-family: var(--font-family-icon);
       font-weight: 900;
     }
   }
@@ -130,7 +130,7 @@
       display: block;
       font-size: 0.9rem;
       font-weight: 600;
-      color: rgba(255, 255, 255, 0.9);
+      color: var(--color-white-alpha-90);
       margin-bottom: 0.5rem;
     }
 
@@ -138,29 +138,29 @@
     .form-select {
       width: 100%;
       padding: 0.75rem 1rem;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: var(--color-white-alpha-10);
+      border: 1px solid var(--color-white-alpha-30);
       border-radius: 12px;
-      color: #fff;
+      color: var(--color-white);
       font-size: 1rem;
       transition: var(--transition-normal);
 
       &::placeholder {
-        color: rgba(255, 255, 255, 0.5);
+        color: var(--color-white-alpha-50);
       }
 
       &:focus {
         outline: none;
-        border-color: rgba(255, 255, 255, 0.5);
-        background: rgba(255, 255, 255, 0.15);
-        box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+        border-color: var(--color-white-alpha-50);
+        background: var(--color-white-alpha-15);
+        box-shadow: 0 0 0 3px var(--color-white-alpha-10);
       }
     }
 
     .form-select {
       option {
-        background: #1e293b;
-        color: #fff;
+        background: var(--color-slate-800);
+        color: var(--color-white);
       }
     }
 
@@ -173,7 +173,7 @@
       gap: 0.5rem;
 
       i {
-        font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+        font-family: var(--font-family-icon);
         font-weight: 900;
       }
     }
@@ -195,15 +195,15 @@
       .spinner {
         width: 20px;
         height: 20px;
-        border: 2px solid rgba(255, 255, 255, 0.3);
-        border-top: 2px solid #fff;
+        border: 2px solid var(--color-white-alpha-30);
+        border-top: 2px solid var(--color-white);
         border-radius: 50%;
         animation: spin 1s linear infinite;
         display: inline-block;
       }
 
       i {
-        font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+        font-family: var(--font-family-icon);
         font-weight: 900;
       }
     }
@@ -211,7 +211,7 @@
 }
 
 .alert-success {
-  background: rgba(16, 185, 129, 0.1);
+  background: var(--color-success-alpha-10);
   border: 1px solid var(--color-success-500);
   color: var(--color-success-300);
   padding: 1rem 1.5rem;
@@ -222,7 +222,7 @@
   gap: 0.75rem;
 
   i {
-    font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+    font-family: var(--font-family-icon);
     font-weight: 900;
   }
 }

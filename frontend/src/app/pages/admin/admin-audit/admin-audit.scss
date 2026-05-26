@@ -12,10 +12,10 @@
 
   .audit-card {
     padding: 2rem;
-    background: #3B59B6;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: var(--color-primary-500);
+    border: 1px solid var(--color-white-alpha-20);
     border-radius: 24px;
-    color: #fff;
+    color: var(--color-white);
     position: relative;
     overflow: hidden;
 
@@ -27,7 +27,7 @@
       .audit-icon {
         width: 60px;
         height: 60px;
-        background: linear-gradient(135deg, #3B59B6, #2d4a9a);
+        background: linear-gradient(135deg, var(--color-primary-500), var(--color-primary-500));
         border-radius: 16px;
         display: flex;
         align-items: center;
@@ -37,8 +37,8 @@
 
         i {
           font-size: 1.5rem;
-          color: #fff;
-          font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+          color: var(--color-white);
+          font-family: var(--font-family-icon);
           font-weight: 900;
         }
       }
@@ -47,14 +47,14 @@
         flex: 1;
 
         h3 {
-          color: #fff;
+          color: var(--color-white);
           font-size: 1.3rem;
           font-weight: 700;
           margin: 0 0 0.5rem 0;
         }
 
         .audit-user {
-          color: rgba(255, 255, 255, 0.7);
+          color: var(--color-white-alpha-70);
           font-size: 0.9rem;
           margin: 0;
         }
@@ -62,13 +62,13 @@
 
       .audit-timestamp {
         .timestamp {
-          color: rgba(255, 255, 255, 0.6);
+          color: var(--color-white-alpha-60);
           font-size: 0.8rem;
           font-weight: 500;
-          background: rgba(255, 255, 255, 0.1);
+          background: var(--color-white-alpha-10);
           padding: 0.25rem 0.75rem;
           border-radius: 12px;
-          border: 1px solid rgba(255, 255, 255, 0.1);
+          border: 1px solid var(--color-white-alpha-10);
         }
       }
     }
@@ -78,15 +78,15 @@
 .empty-state {
   text-align: center;
   padding: 4rem 2rem;
-  background: #3B59B6;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: var(--color-primary-500);
+  border: 1px solid var(--color-white-alpha-20);
   border-radius: 24px;
-  color: #fff;
+  color: var(--color-white);
 
   .empty-icon {
     width: 80px;
     height: 80px;
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--color-white-alpha-10);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -95,21 +95,21 @@
 
     i {
       font-size: 2rem;
-      color: rgba(255, 255, 255, 0.5);
-      font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+      color: var(--color-white-alpha-50);
+      font-family: var(--font-family-icon);
       font-weight: 900;
     }
   }
 
   h3 {
-    color: #fff;
+    color: var(--color-white);
     font-size: 1.5rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
   }
 
   p {
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--color-white-alpha-70);
     font-size: 1rem;
     margin: 0;
   }

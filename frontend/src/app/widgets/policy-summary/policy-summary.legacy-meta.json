@@ -1,0 +1,14 @@
+{
+  "widgetId": "insurance.policy-summary",
+  "role": "subscriber",
+  "legacyInterop": {
+    "pattern": "shared-store-select",
+    "selector": "state.selectedPolicyId",
+    "reactsTo": "SET_SELECTED_POLICY"
+  },
+  "fdc3ConversionTarget": {
+    "method": "fdc3.addContextListener",
+    "contextType": "fdc3.contact",
+    "handler": "setPolicyFromContext(ctx.id.policyId)"
+  }
+}

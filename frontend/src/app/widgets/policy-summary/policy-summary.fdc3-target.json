@@ -1,0 +1,13 @@
+{
+  "appId": "insurance.policy-summary",
+  "title": "Policy Summary",
+  "type": "application",
+  "details": {
+    "url": "https://insurance.example/policy-summary"
+  },
+  "interop": {
+    "userChannels": {
+      "listensFor": ["fdc3.contact"]
+    }
+  }
+}

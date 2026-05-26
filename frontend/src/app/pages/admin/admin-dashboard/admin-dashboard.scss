@@ -8,10 +8,10 @@
 
   .admin-card {
     padding: 2rem;
-    background: #3B59B6;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: var(--color-primary-500);
+    border: 1px solid var(--color-white-alpha-20);
     border-radius: 24px;
-    color: #fff;
+    color: var(--color-white);
     text-decoration: none;
     transition: all 0.3s ease;
     position: relative;
@@ -22,14 +22,14 @@
 
     &:hover {
       transform: translateY(-4px);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-      border-color: rgba(255, 255, 255, 0.3);
+      box-shadow: 0 20px 40px var(--color-black-alpha-20);
+      border-color: var(--color-white-alpha-30);
     }
 
     .admin-card-icon {
       width: 60px;
       height: 60px;
-      background: linear-gradient(135deg, #3B59B6, #2d4a9a);
+      background: linear-gradient(135deg, var(--color-primary-500), var(--color-primary-500));
       border-radius: 16px;
       display: flex;
       align-items: center;
@@ -39,8 +39,8 @@
 
       i {
         font-size: 1.5rem;
-        color: #fff;
-        font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+        color: var(--color-white);
+        font-family: var(--font-family-icon);
         font-weight: 900;
       }
     }
@@ -49,14 +49,14 @@
       flex: 1;
 
       h3 {
-        color: #fff;
+        color: var(--color-white);
         font-size: 1.3rem;
         font-weight: 700;
         margin: 0 0 0.5rem 0;
       }
 
       p {
-        color: rgba(255, 255, 255, 0.7);
+        color: var(--color-white-alpha-70);
         font-size: 0.9rem;
         margin: 0;
         line-height: 1.4;
@@ -64,18 +64,18 @@
     }
 
     .admin-card-arrow {
-      color: rgba(255, 255, 255, 0.5);
+      color: var(--color-white-alpha-50);
       font-size: 1.2rem;
       transition: all 0.3s ease;
 
       i {
-        font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome", sans-serif;
+        font-family: var(--font-family-icon);
         font-weight: 900;
       }
     }
 
     &:hover .admin-card-arrow {
-      color: #fff;
+      color: var(--color-white);
       transform: translateX(4px);
     }
   }

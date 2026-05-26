@@ -1,0 +1,13 @@
+{
+  "appId": "insurance.policy-list",
+  "title": "Policy List",
+  "type": "application",
+  "details": {
+    "url": "https://insurance.example/policy-list"
+  },
+  "interop": {
+    "userChannels": {
+      "broadcasts": ["fdc3.contact"]
+    }
+  }
+}

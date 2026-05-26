@@ -1,0 +1,18 @@
+{
+  "widgetId": "insurance.policy-list",
+  "role": "publisher",
+  "legacyInterop": {
+    "pattern": "shared-store-dispatch",
+    "action": "SET_SELECTED_POLICY",
+    "payload": {
+      "policyId": "string",
+      "policyCode": "string",
+      "policyTitle": "string"
+    }
+  },
+  "fdc3ConversionTarget": {
+    "method": "fdc3.broadcast",
+    "contextType": "fdc3.contact",
+    "notes": "Map policy selection to a standard FDC3 context type during React migration"
+  }
+}

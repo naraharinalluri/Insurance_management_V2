@@ -68,15 +68,20 @@ export class DashboardComponent implements OnInit {
     });
   }
 
-  getStatusColor(status: string): string {
+  getStatusBadgeClass(status: string): string {
     switch (status) {
-      case 'ACTIVE': return 'bg-green-100 text-green-800';
-      case 'CANCELLED': return 'bg-red-100 text-red-800';
-      case 'EXPIRED': return 'bg-gray-100 text-gray-800';
-      case 'PENDING': return 'bg-yellow-100 text-yellow-800';
-      case 'APPROVED': return 'bg-green-100 text-green-800';
-      case 'REJECTED': return 'bg-red-100 text-red-800';
-      default: return 'bg-gray-100 text-gray-800';
+      case 'ACTIVE':
+      case 'APPROVED':
+        return 'badge badge-success';
+      case 'CANCELLED':
+      case 'REJECTED':
+        return 'badge badge-error';
+      case 'EXPIRED':
+        return 'badge badge-info';
+      case 'PENDING':
+        return 'badge badge-warning';
+      default:
+        return 'badge badge-info';
     }
   }
 

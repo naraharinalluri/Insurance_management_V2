@@ -1,0 +1,60 @@
+<div class="page">
+  <nav class="nav">
+    <div class="nav-inner">
+      <h1 class="brand">
+        <i class="fas fa-exchange-alt brand-icon"></i>
+        Legacy Interop Showcase
+      </h1>
+      <div class="nav-actions">
+        <a routerLink="/dashboard" class="btn btn-outline">
+          <i class="fas fa-tachometer-alt"></i>
+          Dashboard
+        </a>
+        <button (click)="authService.logout()" class="btn btn-error">
+          <i class="fas fa-sign-out-alt"></i>
+          Logout
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="section-header">
+      <h2>
+        <i class="fas fa-plug"></i>
+        Legacy Widget Interop
+      </h2>
+      <p>
+        Angular widgets share context through <code>WorkspaceContextService</code>.
+        When migrated to React, the agent replaces this with FDC3-compliant broadcast/listener calls.
+      </p>
+    </header>
+
+    <div class="demo-grid">
+      <app-policy-list-widget />
+      <app-policy-summary-widget />
+    </div>
+
+    <section class="card activity-panel">
+      <header class="activity-header">
+        <h3>Interop Activity</h3>
+        <button type="button" class="btn btn-sm btn-outline" (click)="clearLog()">Clear</button>
+      </header>
+      <div class="activity-log">
+        <p *ngIf="activity.length === 0" class="hint">
+          Click a policy in the list to see legacy dispatch calls.
+        </p>
+        <div *ngFor="let entry of activity" class="log-row">{{ entry }}</div>
+      </div>
+    </section>
+
+    <section class="card notes">
+      <h3>Conversion story</h3>
+      <ul>
+        <li><strong>Angular (now):</strong> <code>workspaceContext.dispatch(SET_SELECTED_POLICY)</code></li>
+        <li><strong>React (target):</strong> <code>fdc3.broadcast(&#123; type: 'fdc3.contact', id: &#123; policyId &#125; &#125;)</code></li>
+        <li>See <code>*.legacy-meta.json</code> and <code>*.fdc3-target.json</code> in each widget folder for agent contracts.</li>
+      </ul>
+    </section>
+  </main>
+</div>

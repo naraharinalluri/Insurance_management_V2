@@ -62,5 +62,10 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/admin/admin-summary/admin-summary').then(m => m.AdminSummaryPage),
     canActivate: [authGuard, roleGuard(['admin'])]
   },
+  {
+    path: 'showcase/interop',
+    loadComponent: () => import('./pages/showcase/interop-demo/interop-demo').then(m => m.InteropDemoComponent),
+    canActivate: [authGuard]
+  },
   { path: '**', redirectTo: '/home' }
 ];

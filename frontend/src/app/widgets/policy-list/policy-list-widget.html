@@ -1,0 +1,23 @@
+<div class="widget policy-list-widget">
+  <header class="widget-header">
+    <h3>Policy List</h3>
+    <span class="widget-id">insurance.policy-list</span>
+  </header>
+
+  <div *ngIf="loading" class="loading"><div class="spinner"></div></div>
+  <div *ngIf="error" class="alert alert-error">{{ error }}</div>
+
+  <ul *ngIf="!loading && !error" class="policy-rows">
+    <li
+      *ngFor="let policy of policies"
+      class="policy-row"
+      [class.selected]="selectedPolicyId === policy._id"
+      (click)="selectPolicy(policy)">
+      <span class="code">{{ policy.code }}</span>
+      <span class="title">{{ policy.title }}</span>
+      <span class="premium">${{ policy.premium }}</span>
+    </li>
+  </ul>
+
+  <p *ngIf="!loading && !error && policies.length === 0" class="empty">No policies available.</p>
+</div>

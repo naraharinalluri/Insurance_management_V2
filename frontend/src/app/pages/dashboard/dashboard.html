@@ -11,6 +11,10 @@
           <i class="fas fa-user-circle"></i>
           Welcome, {{ currentUser?.name }}
         </span>
+        <a routerLink="/showcase/interop" class="btn btn-outline">
+          <i class="fas fa-plug"></i>
+          Interop Demo
+        </a>
         <button class="btn" (click)="authService.logout()">
           <i class="fas fa-sign-out-alt"></i>
           Logout

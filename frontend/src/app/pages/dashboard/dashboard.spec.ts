@@ -233,39 +233,32 @@ describe('DashboardComponent', () => {
     expect(console.error).toHaveBeenCalledWith('Error loading payments:', error);
   });
 
-  it('should return correct status color for ACTIVE', () => {
-    const color = component.getStatusColor('ACTIVE');
-    expect(color).toBe('bg-green-100 text-green-800');
+  it('should return correct status badge for ACTIVE', () => {
+    expect(component.getStatusBadgeClass('ACTIVE')).toBe('badge badge-success');
   });
 
-  it('should return correct status color for CANCELLED', () => {
-    const color = component.getStatusColor('CANCELLED');
-    expect(color).toBe('bg-red-100 text-red-800');
+  it('should return correct status badge for CANCELLED', () => {
+    expect(component.getStatusBadgeClass('CANCELLED')).toBe('badge badge-error');
   });
 
-  it('should return correct status color for EXPIRED', () => {
-    const color = component.getStatusColor('EXPIRED');
-    expect(color).toBe('bg-gray-100 text-gray-800');
+  it('should return correct status badge for EXPIRED', () => {
+    expect(component.getStatusBadgeClass('EXPIRED')).toBe('badge badge-info');
   });
 
-  it('should return correct status color for PENDING', () => {
-    const color = component.getStatusColor('PENDING');
-    expect(color).toBe('bg-yellow-100 text-yellow-800');
+  it('should return correct status badge for PENDING', () => {
+    expect(component.getStatusBadgeClass('PENDING')).toBe('badge badge-warning');
   });
 
-  it('should return correct status color for APPROVED', () => {
-    const color = component.getStatusColor('APPROVED');
-    expect(color).toBe('bg-green-100 text-green-800');
+  it('should return correct status badge for APPROVED', () => {
+    expect(component.getStatusBadgeClass('APPROVED')).toBe('badge badge-success');
   });
 
-  it('should return correct status color for REJECTED', () => {
-    const color = component.getStatusColor('REJECTED');
-    expect(color).toBe('bg-red-100 text-red-800');
+  it('should return correct status badge for REJECTED', () => {
+    expect(component.getStatusBadgeClass('REJECTED')).toBe('badge badge-error');
   });
 
-  it('should return default color for unknown status', () => {
-    const color = component.getStatusColor('UNKNOWN');
-    expect(color).toBe('bg-gray-100 text-gray-800');
+  it('should return default badge for unknown status', () => {
+    expect(component.getStatusBadgeClass('UNKNOWN')).toBe('badge badge-info');
   });
 
   it('should return correct count of active policies', () => {
