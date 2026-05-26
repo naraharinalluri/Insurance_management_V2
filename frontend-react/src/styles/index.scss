@@ -1,0 +1,30 @@
+@use './components';
+@use './page-patterns';
+@use './pages/home';
+@use './pages/dashboard';
+@use './pages/login';
+@use './pages/register';
+@use './pages/policy-list';
+@use './pages/policy-detail';
+@use './pages/my-policies';
+@use './pages/claim-list';
+@use './pages/payment-list';
+@use './pages/admin-dashboard';
+@use './pages/admin-claims';
+@use './pages/admin-agents';
+@use './pages/admin-audit';
+@use './pages/admin-summary';
+@use './pages/interop-demo';
+@use './pages/policy-list-widget';
+@use './pages/policy-summary-widget';
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family-base);
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}

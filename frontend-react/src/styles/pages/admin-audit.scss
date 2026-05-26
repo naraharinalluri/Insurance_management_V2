@@ -1,0 +1,154 @@
+/* ================== Admin Audit Page Specific Styles ================== */
+
+.audit-section {
+  margin-top: 3rem;
+
+  .audit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .audit-card {
+    padding: 2rem;
+    background: var(--color-primary-500);
+    border: 1px solid var(--color-white-alpha-20);
+    border-radius: 24px;
+    color: var(--color-white);
+    position: relative;
+    overflow: hidden;
+
+    .audit-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+
+      .audit-icon {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, var(--color-primary-500), var(--color-primary-500));
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 25px rgba(59, 89, 182, 0.3);
+        flex-shrink: 0;
+
+        i {
+          font-size: 1.5rem;
+          color: var(--color-white);
+          font-family: var(--font-family-icon);
+          font-weight: 900;
+        }
+      }
+
+      .audit-info {
+        flex: 1;
+
+        h3 {
+          color: var(--color-white);
+          font-size: 1.3rem;
+          font-weight: 700;
+          margin: 0 0 0.5rem 0;
+        }
+
+        .audit-user {
+          color: var(--color-white-alpha-70);
+          font-size: 0.9rem;
+          margin: 0;
+        }
+      }
+
+      .audit-timestamp {
+        .timestamp {
+          color: var(--color-white-alpha-60);
+          font-size: 0.8rem;
+          font-weight: 500;
+          background: var(--color-white-alpha-10);
+          padding: 0.25rem 0.75rem;
+          border-radius: 12px;
+          border: 1px solid var(--color-white-alpha-10);
+        }
+      }
+    }
+  }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: var(--color-primary-500);
+  border: 1px solid var(--color-white-alpha-20);
+  border-radius: 24px;
+  color: var(--color-white);
+
+  .empty-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--color-white-alpha-10);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem auto;
+
+    i {
+      font-size: 2rem;
+      color: var(--color-white-alpha-50);
+      font-family: var(--font-family-icon);
+      font-weight: 900;
+    }
+  }
+
+  h3 {
+    color: var(--color-white);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: var(--color-white-alpha-70);
+    font-size: 1rem;
+    margin: 0;
+  }
+}
+
+/* ================== Responsive Design ================== */
+@media (max-width: 768px) {
+  .audit-section {
+    .audit-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .audit-card {
+      padding: 1.5rem;
+
+      .audit-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.75rem;
+
+        .audit-icon {
+          margin: 0 auto;
+        }
+
+        .audit-timestamp {
+          .timestamp {
+            font-size: 0.75rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .audit-section {
+    .audit-card {
+      padding: 1rem;
+    }
+  }
+}
